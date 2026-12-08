@@ -1,1 +1,1 @@
-# Rosalind-solutions-
+# Jency_Practice
