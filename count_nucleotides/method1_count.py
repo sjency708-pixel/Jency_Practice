@@ -1,0 +1,6 @@
+dna=input('Enter a DNA sequence:')
+A= dna.count('A')
+T= dna.count('T')
+G= dna.count('G')
+C= dna.count('C')
+print('The Occurence of ATGC is :', A,T,G,C)
